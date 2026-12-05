@@ -1,59 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=200&section=header&text=Hafiz%20Abdullah%20Waseem&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Hafiz Abdullah Waseem"/>
+<img src="./assets/hero.svg" width="100%" alt="Hafiz Abdullah Waseem: Python learner, AI-assisted builder, founder of NextGen Tech Lab, Lahore. Open to internships."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=Python+Learner+%26+Vibe+Coder;Building+web+apps+with+AI;Founder+of+NextGen+Tech+Lab;Open+to+internships" alt="Python learner and vibe coder"/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafizabdullahwaseem/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hafizadullahwaseem/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hafizadullah677@gmail.com)
+<a href="https://www.linkedin.com/in/hafizabdullahwaseem/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/hafizadullahwaseem/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=22d3ee" alt="Instagram"/></a>
+<a href="mailto:hafizadullah677@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=hafizabdullahwaseem&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
-## 👋 About Me
+## ⚡ About
 
-I'm a student developer from **Pakistan 🇵🇰**, focused on **Python** and **AI-assisted development**. I build projects through *vibe coding*: I plan the idea, direct AI tools, test the result and keep improving it, while learning the code behind it.
+```python
+class Developer:
+    name     = "Hafiz Abdullah Waseem"
+    brand    = "NextGen Tech Lab"
+    focus    = ["Python", "AI-assisted development"]
+    approach = "Vibe coding: plan, prompt, test, learn"
+    open_to  = "Internships and learning opportunities"
+```
 
-- 🐍 **Focus:** Python
-- 🤖 **Learning:** how to use AI properly in real projects
-- 🧪 **Brand:** NextGen Tech Lab
-- 🎯 **Looking for:** internship and learning opportunities
-
-## 🛠️ Toolbox
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![AI Assisted](https://img.shields.io/badge/AI--Assisted_Development-7C3AED?style=flat-square)
+<img src="./assets/workflow.svg" width="100%" alt="How I build: plan, prompt, test, learn"/>
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**PakMatric**](https://github.com/hafizabdullahwaseem/pakmatric) | MCQ quiz web app for 10th class students (BISE Lahore) | Web app (PWA) |
-| [**EduHive ERP**](https://github.com/hafizabdullahwaseem/eduhive-erp) | Offline-first school management desktop app | JavaScript, Electron |
-| [**Python Learning Manager**](https://github.com/hafizabdullahwaseem/python-learning-manager) | Tracks Python study logs and roadmaps | HTML |
-| [**Burger Blaze**](https://github.com/hafizabdullahwaseem/burger-blaze-frontend) | Animated restaurant front-end with 3D visuals | TypeScript, React |
-| [**Portfolio**](https://github.com/hafizabdullahwaseem/Hafiz-Abdullah-portfolio) | My personal portfolio website | HTML |
-
-## 📈 GitHub Activity
-
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=hafizabdullahwaseem&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hafizabdullahwaseem&theme=tokyonight" width="100%" alt="GitHub profile summary"/>
+<a href="https://github.com/hafizabdullahwaseem/pakmatric"><img src="./assets/pakmatric.svg" width="49%" alt="PakMatric: MCQ quiz web app for 10th class students"/></a>
+<a href="https://github.com/hafizabdullahwaseem/eduhive-erp"><img src="./assets/eduhive.svg" width="49%" alt="EduHive ERP: offline-first school management desktop app"/></a>
+<a href="https://github.com/hafizabdullahwaseem/burger-blaze-frontend"><img src="./assets/burger.svg" width="49%" alt="Burger Blaze: animated restaurant website with 3D visuals"/></a>
+<a href="https://github.com/hafizabdullahwaseem/python-learning-manager"><img src="./assets/pylearn.svg" width="49%" alt="Python Learning Manager: study logs and roadmaps"/></a>
 
 </div>
 
-## 🌱 Current Goals
+## 🧰 Tools in My Projects
 
-- [ ] Strengthen Python fundamentals
-- [ ] Publish a Python + AI project
-- [ ] Earn my first certificate
-- [ ] Update this profile every month
+<img src="./assets/toolbox.svg" width="100%" alt="Python, JavaScript, TypeScript, HTML5, CSS3, React, Git, GitHub, AI Tools"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer" width="100%" alt=""/>
+## 📊 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=hafizabdullahwaseem&background=000000&border=26262e&ring=a855f7&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=f5f5f7&currStreakNum=f5f5f7&sideNums=f5f5f7&dates=9ca3af" alt="GitHub streak"/>
+
+</div>
+
+## 🎯 Now
+
+- 🐍 Strengthening Python fundamentals
+- 🤖 Learning to use AI well in real projects
+- 🔜 Next: a Python + AI project
+
+<div align="center">
+
+**[View my portfolio code](https://github.com/hafizabdullahwaseem/Hafiz-Abdullah-portfolio)** · **[Follow my Python journey](https://github.com/hafizabdullahwaseem/python-learning-journey)**
+
+</div>
