@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#a855f7" stop-opacity=".35"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient></defs>
+<style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,monospace}.s{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="598" height="268" rx="18" fill="#050507" stroke="#26262e" stroke-width="2"/>
+<clipPath id="frame"><rect x="2" y="2" width="596" height="266" rx="17"/></clipPath><g clip-path="url(#frame)"><circle cx="540" cy="30" r="150" fill="url(#glow)"/><rect x="30" y="2" width="120" height="4" fill="url(#g)"/><text x="30" y="50" class="m" font-size="17" fill="#22d3ee" letter-spacing="3">CLOUD  /  LINUX</text><text x="30" y="102" class="s" font-size="34" fill="#f5f5f7" font-weight="800">CLOUDPLAY X</text><text x="30" y="148" class="s" font-size="23" fill="#9ca3af" >Cloud account, remote and mount</text><text x="30" y="180" class="s" font-size="23" fill="#9ca3af" >manager for Linux (rclone + FUSE)</text><text x="30" y="236" class="m" font-size="19" fill="#a855f7" >Python  /  Vanilla JS</text><text x="530" y="238" class="s" font-size="32" fill="#22d3ee" >→</text></g></svg>
